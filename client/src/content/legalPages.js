@@ -93,7 +93,7 @@ export const LEGAL_PAGES = {
       },
       {
         heading: 'Content standards',
-        body: `The public catalogue is curated for a general audience and Google AdSense publisher policies. Sexually explicit, pornographic, or primarily erotic titles are not published. If you find a title that should be reviewed, contact us with the page URL.`
+        body: `The public catalogue is curated for a general audience. Sexually explicit, pornographic, or primarily erotic titles are not published. If you find a title that should be reviewed, contact us with the page URL.`
       },
       {
         heading: 'Liability',
@@ -133,11 +133,7 @@ export const LEGAL_PAGES = {
       },
       {
         heading: 'Cookies & analytics',
-        body: `We may use cookies and similar technologies through Google Analytics 4 and Google AdSense to measure traffic and display advertisements. You can control cookies through your browser settings. Third-party embed players may set their own cookies when you play content.`
-      },
-      {
-        heading: 'Advertising',
-        body: `We use Google AdSense to show ads. Google may use cookies or device identifiers to serve personalised or non-personalised ads according to your settings and applicable law. Learn more in Google’s advertising policies and your Google account ad settings.`
+        body: `We may use cookies and similar technologies through Google Analytics 4 to measure traffic when enabled. You can control cookies through your browser settings. Third-party embed players may set their own cookies when you play content.`
       },
       {
         heading: 'Sharing of data',
@@ -163,7 +159,7 @@ export const LEGAL_PAGES = {
       },
       {
         heading: 'Content standards',
-        body: `NK Movie Hub is intended for general audiences and Google AdSense programme policies. We do not publish sexually explicit, pornographic, sexually suggestive entertainment, or titles focused on sexual education or adult themes (including obfuscated titles). Titles that violate these standards are removed or hidden without notice.`
+        body: `NK Movie Hub is intended for general audiences. We do not publish sexually explicit, pornographic, sexually suggestive entertainment, or titles focused on sexual education or adult themes (including obfuscated titles). Titles that violate these standards are removed or hidden without notice.`
       },
       {
         heading: 'Use of the service',
